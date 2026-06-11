@@ -6,6 +6,8 @@ public class DesafioTaxaEntrega {
         System.out.println("Quantos Km's você irá percorrer: ");
         int distancia = input.nextInt();
 
+        String PullRequest = "Testando";
+
         boolean chuva = false;
         double preco_distancia = 0;
 
