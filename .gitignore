@@ -4,6 +4,9 @@ out/
 !**/src/test/**/out/
 .kotlin
 *.iml
+.idea/
+**/__pycache__/
+*.xml
 ### Eclipse ###
 .apt_generated
 .classpath
