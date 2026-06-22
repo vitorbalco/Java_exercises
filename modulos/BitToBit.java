@@ -4,6 +4,7 @@ public class BitToBit {
 
 
 
+            var string = "estou testando o PR";
             var value1 = -12;
             var value2 = 2;
             var result = Integer.toBinaryString(value1 >>> value2);
