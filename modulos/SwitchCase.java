@@ -13,31 +13,28 @@ public class SwitchCase {
             var valor = scanner.nextInt();
 
             var message = switch (valor) {
-                case 1, 7 -> {
-                    System.out.println("FOI ADICIONADO 40 REAIS A SUA CONTA");
-                    valor_na_conta = valor_na_conta + 40;
 
-                    var day = valor == 1 ? "Segunda" : "Copa do Mundo";
-                    yield String.format("Hoje é segunda-feira, %s \\o/ ", day);
-
-                } /*
+                case 1: System.out.println("FOI ADICIONADO 40 REAIS A SUA CONTA");
+                 valor_na_conta = valor_na_conta + 40;
+                    yield "Sucesso: Opção 1 processada";
                 case 2 : System.out.println("FOI ADICIONADO 60 REAIS A SUA CONTA");
                 valor_na_conta = valor_na_conta + 60;
-                break;
+                    yield "Sucesso: Opção 2 processada";
                 case 3 : System.out.println("FOI ADICIONADO 80 REAIS A SUA CONTA");
                 valor_na_conta = valor_na_conta + 80;
-                break;
+                    yield "Sucesso: Opção 3 processada";
                 case 4: System.out.println("FOI ADICIONADO 100 REAIS A SUA CONTA");
                 valor_na_conta = valor_na_conta + 100;
-                break;
+                    yield "Sucesso: Opção 4 processada";
                 case 5: System.out.println("FOI ADICIONADO 120 REAIS A SUA CONTA");
                 valor_na_conta = valor_na_conta + 120;
-                break;
-                default : System.out.println("NÃO EXISTE ESSE VALOR");
-            }
-            System.out.printf("VALOR QUE VOCÊ POSSUI NA CONTA É: %s", valor_na_conta);
-           */
+                    yield "Sucesso: Opção 5 processada";
+                default :
+                    yield "NÃO EXISTE ESSE VALOR";
+            };
+            System.out.printf(" %s  //// VALOR QUE VOCÊ POSSUI NA CONTA É: %s",message, valor_na_conta);
+
 
             };
         }
-}
+
