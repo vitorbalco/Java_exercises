@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class WhileTWO {
+public class ExerciseFOR {
 
     public static void main(String[] args) {
         System.out.println("-----TABUADA-----");
@@ -12,9 +12,9 @@ public class WhileTWO {
         int i = 0;
         int f = 0;
         for (i = 0; i <= tabuada * 10; i++) {
-                if (i % tabuada == 0) {
-                    System.out.printf("%s x %s : %s \n", tabuada, f++, i);
-                }
+            if (i % tabuada == 0) {
+                System.out.printf("%s x %s : %s \n", tabuada, f++, i);
             }
         }
     }
+}
