@@ -11,6 +11,8 @@ public class SortNumbersExercise {
             var numero_definitivo = 3;
 
             var numero_teste_para_meu_pr = 20000;
+            System.out.println(numero_teste_para_meu_pr);
+
 
             for (int i = 1; i <= numero_definitivo; i++) {
                 System.out.printf("Informe o %s numero: \n ", i);
