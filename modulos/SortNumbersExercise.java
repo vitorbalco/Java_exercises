@@ -9,6 +9,7 @@ public class SortNumbersExercise {
             int numero_usuario = ler.nextInt();
 
             var numero_definitivo = 3;
+
             var numero_teste_para_meu_pr = 20000;
 
             for (int i = 1; i <= numero_definitivo; i++) {
